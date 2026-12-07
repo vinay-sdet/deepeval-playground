@@ -1,5 +1,3 @@
-"""Test a dummy voice agent on macOS with Groq transcription and the chapter judge."""
-
 import os
 from pathlib import Path
 import shutil
