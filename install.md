@@ -1,8 +1,8 @@
 # Hello World with DeepEval and uv
 
-This chapter uses Python 3.12 and DeepEval 4.3.7. The first test checks the output of a local greeting function and runs without an API key.
+We use Python 3.12 and DeepEval 4.3.7. The first test checks the output of a local greeting function and runs without an API key.
 
-## Set up the chapter
+## Set up 
 
 Check that `uv` is available with `uv --version`. If you need to install it, follow the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/).
 
