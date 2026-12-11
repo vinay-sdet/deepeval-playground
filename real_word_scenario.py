@@ -1,4 +1,4 @@
-"""Evaluate the live BrowserBash chatbot with the chapter's Groq judge."""
+"""Evaluate the live BrowserBash chatbot with the chapter's Groq judge"""
 
 import json
 import subprocess
